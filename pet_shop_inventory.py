@@ -22,7 +22,7 @@ def sell_item():
         print("❌ Invalid category.")
         return
 
-    print("Available items:", list(petShop["supplies"][category].keys()))
+    print("Avail/klktable items:", list(petShop["supplies"][category].keys()))
     item = input("Enter item name exactly as shown: ").strip()
 
     if item not in petShop["supplies"][category]:
